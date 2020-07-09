@@ -1,11 +1,12 @@
 ### This example introduces in the calculation of frustration and the outputs provided for the analysis.
 
-#Frustration calculation
+# Frustration calculation
 
-### Load the frustratometeR library
-library(frustratometeR)
+Load the frustratometeR library
+`library(frustratometeR)`
 
 Calculate the frustration of a structure to be downloaded from the _PDB_. If you have the structure, you can indicate its path with the _PdbFile_ parameter. The calculation mode (configurational, mutational or singleresidue) can be indicated. The results are stored in _ResultsDir_. In addition, graphics may or may not be included in the output with the _Graphic_ parameter.On the other hand, if you want to analyze only one chain, it is indicated in _Chain_.
+
 `Pdb=calculate_frustration(PdbID="1n0r", Modes = "configurational", ResultsDir = "home/Results/")`
 
 
