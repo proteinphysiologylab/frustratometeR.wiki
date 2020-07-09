@@ -9,7 +9,7 @@ Pdb=calculate_frustration(PdbID="1n0r", Modes = "configurational", ResultsDir = 
 
 plot_5Andens(Pdb)
 
-[5Adens](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational.png_5Adens.png)
+![5Adens](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational.png_5Adens.png)
 
 plot_5Adens_proportions(Pdb)
 
