@@ -1,4 +1,4 @@
-### This example will introduce the analysis of frustration along a 
+### This example will present the analysis of frustration along molecular dynamics.
 
 FrustratometeR allows us to analyze frustration along a dynamic. To do this, previously from a dynamic, the structure of the N frames must be obtained separately and placed in a directory. Subsequently (optional), a vector must be created that contains the names of the structures in the desired order:
 
