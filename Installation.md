@@ -1,18 +1,41 @@
-**# installation**
+## **Installation**
+
+library(usethis)
 
 library(devtools)
-install_github("gonzaparra/frustratometeR")
 
-## **dependencies**
-**R packages**
- bio3D install.packages("bio3d")
+library(bio3d)
 
-**Python**
-numpy pip install numpy note: replace pip by pip3 if needed
+library(ggplot2)
 
-**others **
-pymol sudo apt install pymol
+library(reshape2)
 
-perl
+library(magick)
 
-modeller
+install_github("proteinphysiologylab/frustratometeR")
+
+## **Dependencies**
+
+### R packages 
+
+install.packages(c("bio3d", "usethis", "devtools", "ggplot2", "reshape2", "magick","msa"))
+
+### Python 3
+
+numpy `python3 -m pip install numpy`
+
+biopython `python3 -m pip install biopython`
+
+### Others
+
+pymol `sudo apt install pymol`
+
+magick `sudo apt-get install -y libmagick++-dev`
+
+perl `sudo apt-get install perl`
+
+modeller (you need to install a licenced version of modeller in order to use some of the frustratometeR functionalities, https://salilab.org/modeller/)
+
+### You can find an example of how to use the package at:
+
+https://github.com/proteinphysiologylab/frustratometeR/tree/master/Examples
