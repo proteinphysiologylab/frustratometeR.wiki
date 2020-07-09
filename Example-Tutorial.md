@@ -27,7 +27,8 @@ The graph can be made in this way, taking the frustrated PDB object as a paramet
 
 `plot_5Adens_proportions(Pdb)`
 
-![5AdensProportion](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational_5Adens_around.png)
+![5AdensProportion](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/1n0r_configurational_5Adens_around.png?raw=true)
+
 
 ### Contact map between structure residues with their respective frustration
 The graph can be made in this way, taking the frustrated PDB object as a parameter. It can also be done for a specific chain.
