@@ -18,7 +18,7 @@ The graph can be made in this way, taking the frustrated PDB object as a paramet
 
 `plot_5Andens(Pdb)`
 
-![5Adens](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational.png_5Adens.png)
+![5Adens](https://raw.githubusercontent.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational.png_5Adens.png)
 
 ### Proportion of density of local frustration in a sphere of 5A for each residue in the structure.
 The graph can be made in this way, taking the frustrated PDB object as a parameter. It can also be done for a specific chain.
