@@ -20,8 +20,6 @@ The graph can be made in this way, taking the frustrated PDB object as a paramet
 
 ![5Adens](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/1n0r_configurational.png_5Adens.png?raw=true)
 
-
-
 ### Proportion of density of local frustration in a sphere of 5A for each residue in the structure.
 The graph can be made in this way, taking the frustrated PDB object as a parameter. It can also be done for a specific chain.
 
@@ -29,17 +27,16 @@ The graph can be made in this way, taking the frustrated PDB object as a paramet
 
 ![5AdensProportion](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/1n0r_configurational_5Adens_around.png?raw=true)
 
-
 ### Contact map between structure residues with their respective frustration
 The graph can be made in this way, taking the frustrated PDB object as a parameter. It can also be done for a specific chain.
 
 `plot_contact_map(Pdb)`
 
-![ContactMap](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational_map.png)
+![ContactMap](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/1n0r_configurational_map.png?raw=true)
 
 ### Pymol representation of the three-dimensional structure with its respective contacts.
 The graph can be made in this way, taking the frustrated PDB object as a parameter. It can also be done for a specific chain. The contacts are represented in continuous line (short or long) or dotted (water-mediated) and with different colors, in green (minimally frustrated) and red (highly frustrated). Neutral contacts are not shown.
 
 `view_frustration_pymol(Pdb)`
 
-![pymol](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_pymol_configurational.png)
+![pymol](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/1n0r_pymol_configurational.png?raw=true)
