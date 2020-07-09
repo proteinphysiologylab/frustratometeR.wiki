@@ -30,9 +30,13 @@ In addition, it gives us gifs of the local frustration ratio (sphere 5A) of each
 
 On the other hand, it offers us the Frustra Movie that allows us to see localized changes of frustration by directly observing the three-dimensional structure:
 
-![Frustra_movie]()
+![Frustra_movie](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/movie.gif?raw=true)
 
 Furthermore, it allows us to analyze the frustration variations of the contacts formed by the specific residue throughout the entire molecular dynamics. For the configurational and mutational mode we have:
 
 ![Specific_residueConf](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/specificresidueconf.png?raw=true)
+
+For single-residue we have the variation of the Frustration Index of a specific residue along the molecular dynamics:
+
+![Specific_residueSingle](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/dynamic_IndexFrustration_singleresidue_Res47.png?raw=true)
 
