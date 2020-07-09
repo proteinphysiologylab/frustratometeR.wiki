@@ -34,6 +34,9 @@ The graph can be made in this way, taking the frustrated PDB object as a paramet
 
 ![ContactMap](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational_map.png)
 
-view_frustration_pymol(Pdb)
+### Pymol representation of the three-dimensional structure with its respective contacts.
+The graph can be made in this way, taking the frustrated PDB object as a parameter. It can also be done for a specific chain. The contacts are represented in continuous line (short or long) or dotted (water-mediated) and with different colors, in green (minimally frustrated) and red (highly frustrated). Neutral contacts are not shown.
+
+`view_frustration_pymol(Pdb)`
 
 ![pymol](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_pymol_configurational.png)
