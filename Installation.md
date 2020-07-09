@@ -1,40 +1,30 @@
 ## **Installation**
 
-library(usethis)
+`invisible(lapply(c("bio3d", "usethis", "devtools", "ggplot2", "reshape2", "magick","msa"), library, character.only = TRUE))`
 
-library(devtools)
-
-library(bio3d)
-
-library(ggplot2)
-
-library(reshape2)
-
-library(magick)
-
-install_github("proteinphysiologylab/frustratometeR")
+`install_github("proteinphysiologylab/frustratometeR")`
 
 ## **Dependencies**
 
 ### R packages 
 
-install.packages(c("bio3d", "usethis", "devtools", "ggplot2", "reshape2", "magick","msa"))
+`install.packages(c("bio3d", "usethis", "devtools", "ggplot2", "reshape2", "magick","msa"))`
 
 ### Python 3
 
-numpy `python3 -m pip install numpy`
+* numpy `python3 -m pip install numpy`
 
-biopython `python3 -m pip install biopython`
+* biopython `python3 -m pip install biopython`
 
 ### Others
 
-pymol `sudo apt install pymol`
+* pymol `sudo apt install pymol`
 
-magick `sudo apt-get install -y libmagick++-dev`
+* magick `sudo apt-get install -y libmagick++-dev`
 
-perl `sudo apt-get install perl`
+* perl `sudo apt-get install perl`
 
-modeller (you need to install a licenced version of modeller in order to use some of the frustratometeR functionalities, https://salilab.org/modeller/)
+* modeller (you need to install a licenced version of modeller in order to use some of the frustratometeR functionalities, https://salilab.org/modeller/)
 
 ### You can find an example of how to use the package at:
 
