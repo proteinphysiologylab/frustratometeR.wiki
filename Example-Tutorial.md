@@ -40,3 +40,6 @@ The graph can be made in this way, taking the frustrated PDB object as a paramet
 `view_frustration_pymol(Pdb)`
 
 ![pymol](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/1n0r_pymol_configurational.png?raw=true)
+
+
+
