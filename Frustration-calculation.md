@@ -1,7 +1,5 @@
 ### This example introduces in the calculation of frustration and the outputs provided for the analysis.
 
-# Frustration calculation
-
 Load the frustratometeR library
 
 `library(frustratometeR)`
