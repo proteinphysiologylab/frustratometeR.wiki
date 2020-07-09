@@ -3,6 +3,7 @@
 # Frustration calculation
 
 Load the frustratometeR library
+
 `library(frustratometeR)`
 
 Calculate the frustration of a structure to be downloaded from the _PDB_. If you have the structure, you can indicate its path with the _PdbFile_ parameter. The calculation mode (configurational, mutational or singleresidue) can be indicated. The results are stored in _ResultsDir_. In addition, graphics may or may not be included in the output with the _Graphic_ parameter.On the other hand, if you want to analyze only one chain, it is indicated in _Chain_.
@@ -10,15 +11,26 @@ Calculate the frustration of a structure to be downloaded from the _PDB_. If you
 `Pdb=calculate_frustration(PdbID="1n0r", Modes = "configurational", ResultsDir = "home/Results/")`
 
 
-plot_5Andens(Pdb)
+## Possible graphics:
+
+### Density of local frustration in a sphere of 5A for each residue of the structure.
+The graph can be made in this way, taking the frustrated PDB object as a parameter. It can also be done for a specific chain.
+
+`plot_5Andens(Pdb)`
 
 ![5Adens](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational.png_5Adens.png)
 
-plot_5Adens_proportions(Pdb)
+### Proportion of density of local frustration in a sphere of 5A for each residue in the structure.
+The graph can be made in this way, taking the frustrated PDB object as a parameter. It can also be done for a specific chain.
+
+`plot_5Adens_proportions(Pdb)`
 
 ![5AdensProportion](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational_5Adens_around.png)
 
-plot_contact_map(Pdb)
+### Contact map between structure residues with their respective frustration
+The graph can be made in this way, taking the frustrated PDB object as a parameter. It can also be done for a specific chain.
+
+`plot_contact_map(Pdb)`
 
 ![ContactMap](https://github.com/proteinphysiologylab/frustratometeR/tree/master/WikiImages/1n0r_configurational_map.png)
 
