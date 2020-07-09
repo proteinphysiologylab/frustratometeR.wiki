@@ -28,7 +28,7 @@ In addition, it gives us gifs of the local frustration ratio (sphere 5A) of each
 
 ![Gif_ContactMap](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/contactMap_configurational.gif?raw=true)
 
-On the other hand, it offers us the Frustra Movie that allows us to see localized changes of frustration by directly observing the three-dimensional structure:
+On the other hand, it offers us the Frustra Movie that allows us to see localized changes in frustration by directly observing the three-dimensional structure. To do this initially, the script [ResultDir] /FrustraMovie/representations_configurational.pml must be opened with Pymol, which will load each frame to adjust the viewing angle. When you have chosen it, run the script [ResultDir] /FrustraMovie/GenerateMovie_configurational.pml which will create the movie that you can store as a gif:
 
 ![Frustra_movie](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/movie.gif?raw=true)
 
