@@ -26,6 +26,6 @@ In addition, it gives us gifs of the local frustration ratio (sphere 5A) of each
 
 `gif_contact_map(PdbDir = "/home/Documents/Dynamic/" ,OrderList = OrderList, Modes = "configurational")`
 
-![df](df)
+![Gif_ContactMap](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/contactMap_configurational.gif?raw=true)
 
 
