@@ -15,7 +15,7 @@ In case of a multimeric protein structure you can decide if to frustrate a speci
 `mutate_res(PdbPath ="/home/Documents/1ihk.pdb",JobDir = "home/Documents/JobDir/",Modes = "configurational",Resno = 94, Chain = "A", Split = TRUE, Method = "Threading")`
 
 ### Visualisations:
-The configurational and mutational modes are contact specific. Every time we mutate a residue, we can change the frustration values for the native contacts, some contacts may disappear and new ones can be established as well. To summarise what happens when we mutate a certain residue by all alternative aminoacids we generate specific visualisations. For this, parameters similar to _mutate_res()_ must be indicated, unlike the complete path of the obtained table.
+The configurational and mutational modes are contact specific. Every time we mutate a residue, we can change the frustration values for the native contacts, some contacts may disappear and new ones can be established as well. To summarise what happens when we mutate a certain residue by all alternative aminoacids we generate specific visualisations. For this, the function receives the same parameters as the _mutate_res()_ function. The complete path to the summarised results in the calculation process have to be included as well. 
 
 `plot_mutate_res(PdbPath = "/home/Documents/1ihk.pdb", DataFile = "home/Documents/JobDir/FrustrationData/configurational_Res94.txt", Modes = "configurational",Chain = "A",Resno = 94, ResultDir = "home/Documents/JobDir/")`
 
