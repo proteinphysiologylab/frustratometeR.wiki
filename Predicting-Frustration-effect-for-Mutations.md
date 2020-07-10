@@ -22,7 +22,7 @@ For the configurational and mutational mode, for each contact established by the
 
 For the singleresidue mode, since it is not by contact, we can make a graph of the difference in frustration with respect to the native (in structure). To do this, you must indicate the full path of the directory where the obtained table or tables are for a remainder or several by running _mutate_res()_ in this mode. FrustratometeR is capable of graphing for more than one residue in this case.
 
-plot_delta_frus(PdbPath = "/home/Documents/1ihk.pdb", DataDir = "home/Documents/JobDir/FrustrationData/" , ResultDir = JobDir, Chain = "A")
+`plot_delta_frus(PdbPath = "/home/Documents/1ihk.pdb", DataDir = "home/Documents/JobDir/FrustrationData/" , ResultDir = JobDir, Chain = "A")`
 
 ![sing94](https://github.com/proteinphysiologylab/frustratometeR/blob/master/WikiImages/Delta_frus.png?raw=true)
 
