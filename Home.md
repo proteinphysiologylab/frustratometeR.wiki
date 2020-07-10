@@ -1,6 +1,6 @@
 # FrustratometeR: An R package to calculate energetic local frustration in proteins
 
-Energetic local frustration has been extensively linked to multiple functional aspects of proteins. The protein frustratometer has been present as a [web server](http://frustratometer.qb.fcen.uba.ar/) service since 2012, receiving more than 170 citations so far. Here we present, frustratometeR, a standalone R package that extends the set of analysis present at the web server together with brand new functionalities to help elucidate the role of local frustration in proteins function and dynamics. 
+Energetic local frustration has been extensively linked to multiple functional aspects of proteins. The protein frustratometer has been present as a [web server](http://frustratometer.qb.fcen.uba.ar/) service since 2012. Here we present, frustratometeR, a standalone R package that extends the set of analysis present at the web server together with brand new functionalities to help elucidate the role of local frustration in proteins function and dynamics. 
 
 **Description:**
 
