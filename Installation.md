@@ -6,7 +6,7 @@
 
 ## **Dependencies**
 
-### R packages
+### R packages (version R >= 3.6.3 required)
 
 `install.packages(c("bio3d", "usethis", "devtools", "ggplot2", "reshape2", "magick","msa"))`
 
