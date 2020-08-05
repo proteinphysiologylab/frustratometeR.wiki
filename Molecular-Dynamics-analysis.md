@@ -12,7 +12,7 @@ In this example we have 30 structures called pdb [i] .pdb, where i goes from 1 t
 
 Now, the dynamic for which we will indicate the full path of the directory where the structures are located (PdbDir), the order in which they will be analyzed (OrderList, optional), the number of the residue to analyze (Resno), its chain will be frustrated (Chain) and other parameters associated with frustration such as (Modes) mode:
 
-`dynamicdynamic_frustration(PdbDir = "/home/Documents/Dynamic/",OrderList = OrderList,Modes = "configurational", Resno = 47, GIFs = FALSE ,ResultsDir = ResultDir,"/home/Documents/Results/")`
+`dynamicdynamic_frustration(PdbDir = "/home/Documents/Dynamic/",OrderList = OrderList,Modes = "configurational", Resno = 47, GIFs = FALSE ,ResultsDir = "/home/Documents/Results/")`
 
 ## The following results are obtained from the previous execution
 
